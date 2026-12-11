@@ -1,0 +1,6 @@
+{
+  "name": "잔디밭 두더지 잡기",
+  "description": "닉네임을 입력하고 30초 동안 0.8초마다 올라오는 두더지와 황금 두더지를 잡는 단일 index.html 웹 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
